@@ -1,0 +1,24 @@
+HavocRGB licence
+
+Copyright (c) 2026 Havoc (104Havoc). All rights reserved, except for what is allowed here.
+
+You may:
+- use HavocRGB for free, at home and at work, on as many PCs as you like
+- keep and use every version you have, for as long as you like
+- share the unchanged installer once that version is free for everyone
+
+Please don't:
+- sell HavocRGB or ask money for it
+- put a changed copy online, or pretend that it is yours
+
+HavocRGB uses other people's work, such as Qt, under licences of their own. They are in the folder
+"licenses", and nothing above takes away a right that they give you. You may replace the Qt files
+with your own version, and take HavocRGB apart as far as you need for that.
+
+Flashing lights: strobe, disco and fast games can make your lights flash quickly. That can cause a
+seizure in people with photosensitive epilepsy. Strobe is off until you switch it on.
+
+HavocRGB comes as it is, without any warranty. As far as the law allows, its makers are not
+responsible for damage from using it.
+
+HavocRGB is not affiliated with the brands it works with. Their names belong to their owners.
