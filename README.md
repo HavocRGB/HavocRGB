@@ -2,7 +2,7 @@
 
 **Your lights follow your screen.** A Windows program for your lamps, keyboard, mouse and PC. Free, no ads, no account.
 
-[**Download HavocRGB 1.0 beta**](https://github.com/HavocRGB/HavocRGB/releases/download/v1.0-beta/HavocRGB-Setup-1.0-beta.exe) · [havocrgb.com](https://havocrgb.com)
+[**Download the HavocRGB beta**](https://github.com/HavocRGB/HavocRGB/releases/latest) · [havocrgb.com](https://havocrgb.com)
 
 The real HavocRGB only comes from havocrgb.com and this page.
 
