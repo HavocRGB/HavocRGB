@@ -17,6 +17,8 @@ The real HavocRGB only comes from havocrgb.com and this page.
 | Monitor | LG UltraGear 27G850A-B, over its USB cable. Others with a light on the back may work |
 | Power meter | Thermal Grizzly WireView Pro II |
 
+Does OpenRGB say a file like `VCRUNTIME140.dll` is missing? Install [Microsoft's Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe) first.
+
 ## What you need
 
 - Windows 10 or 11
